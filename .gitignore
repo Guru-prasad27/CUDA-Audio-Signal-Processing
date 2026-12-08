@@ -1,0 +1,22 @@
+
+# Compiled executable
+gpu_processor
+
+# Binary input/output files
+dataset/*.bin
+output/*.bin
+results/*.bin
+
+# Generated WAV dataset
+dataset/samples/
+
+# Generated CPU audio
+output/cpu/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Temporary benchmark files
+output/benchmark_*
+results/benchmark_*
