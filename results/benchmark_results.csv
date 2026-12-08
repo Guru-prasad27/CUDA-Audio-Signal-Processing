@@ -1,0 +1,4 @@
+Metric,Time_ms
+CPU filtering,7.152
+GPU end-to-end,459.805
+GPU filtering + cuFFT,3.92589

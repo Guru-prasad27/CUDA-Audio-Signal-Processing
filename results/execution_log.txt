@@ -1,0 +1,18 @@
+==================================
+ CUDA Audio Signal Processing
+==================================
+make: Nothing to be done for 'all'.
+mkdir -p output results
+./gpu_processor dataset/audio_input.bin output/gpu_audio.bin results/gpu_spectrum.bin 120
+
+========== CUDA AUDIO PROCESSING ==========
+GPU batch files: 120
+Samples per file: 32000
+Total samples: 3840000
+CUDA filter + cuFFT time: 3.96941 ms
+Processed audio saved successfully
+Frequency spectrum saved successfully
+===========================================
+==================================
+ Processing completed successfully
+==================================
