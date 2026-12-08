@@ -59,7 +59,7 @@ python3 src/cpu_processing.py \
     --input-dir dataset/samples \
     --output-dir output/cpu \
     --result-dir results
-
+```
 
 # Dataset Information
 
